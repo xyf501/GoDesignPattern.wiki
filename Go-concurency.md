@@ -7,3 +7,4 @@ the languages we are using are still the ones created when we had single core CP
 - Parallelism is about doing many things at the same time
 
 ![tandem bike](http://www.2011.handmadebicycleshow.com/wp-content/uploads/2011/01/Tetra-Tandem-Coupled-Complete.jpg "tandem bike")
+
