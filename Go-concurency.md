@@ -27,3 +27,6 @@ concurrency is about structure and parallelism is about execution
 
 ## Pipeline pattern
 - demo [Pipeline]
+
+## Workers pool pattern
+- demo [Workers pool pattern]
