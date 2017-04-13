@@ -11,7 +11,11 @@ the languages we are using are still the ones created when we had single core CP
 Recap:
 concurrency is about structure and parallelism is about execution
 
-Goroutine
-demo1: [Hello world!](https://play.golang.org/p/crY9hIbvuA)
-demo2: [Wait Group](https://play.golang.org/p/m2i7C_H_mX) 
-demo3: [wait group + callback](https://play.golang.org/p/K-WUm1pCHM)
+## Goroutine
+- demo1: [Hello world!](https://play.golang.org/p/crY9hIbvuA)
+- demo2: [Wait Group](https://play.golang.org/p/m2i7C_H_mX) 
+- demo3: [wait group + callback](https://play.golang.org/p/K-WUm1pCHM)
+
+## Barrier pattern
+## Future pattern
+## Pipeline pattern
