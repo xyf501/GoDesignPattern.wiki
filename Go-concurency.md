@@ -29,7 +29,7 @@ concurrency is about structure and parallelism is about execution
 ## Pipeline pattern
 ![figure 2](http://i66.tinypic.com/2q221yo.jpg "")
 ![figure 3](http://i64.tinypic.com/21j0p4p.jpg "")
-- demo [Pipeline]()
+- demo [Pipeline](https://play.golang.org/p/hCAWpPOO-8)
 
 ## Workers pool pattern
 - demo [Workers pool pattern]
