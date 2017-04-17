@@ -21,13 +21,13 @@ concurrency is about structure and parallelism is about execution
 - demo6: [concurrent singleton using RWMutex](https://play.golang.org/p/IAGsK1r1SZ)
 
 ## Barrier pattern
-- demo [Barrier]
+- demo [Barrier](https://play.golang.org/p/x19ePJhjkM)
 
 ## Future pattern
 - demo [Future]
 
 ## Pipeline pattern
-- demo [Pipeline]
+- demo [Pipeline]()
 
 ## Workers pool pattern
 - demo [Workers pool pattern]
