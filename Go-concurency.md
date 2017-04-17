@@ -23,13 +23,10 @@ concurrency is about structure and parallelism is about execution
 ## Barrier pattern
 - demo [Barrier](https://play.golang.org/p/x19ePJhjkM)
 
-## Future pattern
-- demo [Future]
-
 ## Pipeline pattern
 ![figure 2](http://i66.tinypic.com/2q221yo.jpg "")
 ![figure 3](http://i64.tinypic.com/21j0p4p.jpg "")
 - demo [Pipeline](https://play.golang.org/p/hCAWpPOO-8)
 
 ## Workers pool pattern
-- demo [Workers pool pattern]
+- demo [Workers pool pattern](https://play.golang.org/p/ZseWvB5xxR)
