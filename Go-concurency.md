@@ -17,7 +17,8 @@ concurrency is about structure and parallelism is about execution
 - demo3: [wait group + callback](https://play.golang.org/p/K-WUm1pCHM)
 - demo4: [mutex](https://play.golang.org/p/_3jhOhnEn1)
 - demo5: [Channels](https://play.golang.org/p/CFcQuU9sC)
-- demo6: [concurrent singleton]
+- demo6: [concurrent singleton using chanel](https://play.golang.org/p/CRM-Hwz-vW)
+- demo6: [concurrent singleton using RWMutex](https://play.golang.org/p/IAGsK1r1SZ)
 
 ## Barrier pattern
 - demo [Barrier]
